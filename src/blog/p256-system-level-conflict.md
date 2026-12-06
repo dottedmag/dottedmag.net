@@ -98,3 +98,7 @@ There is also a question of why the same trade-off was appropriate for an epheme
 The computational cost of verifying a firmware signature once per boot is hardly comparable to the computational cost of establishing millions of TLS connections per second. The cost of replacing the corresponding cryptographic algorithms is hardly comparable either.
 
 Saving CPU cycles is an optimization. Having the rest of humanity pay for the consequences of saving those CPU cycles is a rather different proposition.
+
+<hr>
+
+*[Comments here](https://news.ycombinator.com/item?id=50783069)*
